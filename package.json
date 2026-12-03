@@ -1,0 +1,56 @@
+{
+  "name": "open-food-facts-nutrition-barcodes-mcp",
+  "version": "1.0.0",
+  "description": "Live Open Food Facts v2 barcode lookup, CPG catalog search, nutrition facts, allergen and additive screening, and Nutri-Score / Eco-Score data over MCP.",
+  "type": "module",
+  "license": "MIT",
+  "author": "theluckystrike",
+  "mcpName": "io.github.theluckystrike/open-food-facts-nutrition-barcodes-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/open-food-facts-nutrition-barcodes-mcp"
+  },
+  "homepage": "https://www.mcpstamp.com/free-servers/open-food-facts-nutrition-barcodes-mcp/",
+  "bin": {
+    "open-food-facts-nutrition-barcodes-mcp": "dist/stdio.js"
+  },
+  "main": "dist/stdio.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && vitest run",
+    "start": "node dist/stdio.js",
+    "deploy": "wrangler deploy --config wrangler.toml",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "open-food-facts",
+    "nutrition",
+    "barcodes",
+    "upc",
+    "ean",
+    "allergens",
+    "nutriscore",
+    "cpg",
+    "cloudflare-workers"
+  ]
+}

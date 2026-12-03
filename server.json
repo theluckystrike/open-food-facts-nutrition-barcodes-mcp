@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/open-food-facts-nutrition-barcodes-mcp",
+  "title": "Open Food Facts Nutrition Barcodes MCP",
+  "description": "Live Open Food Facts barcode lookup, nutrition facts, allergens, additives, and Nutri-Score.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/open-food-facts-nutrition-barcodes-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/open-food-facts-nutrition-barcodes-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://open-food-facts-nutrition-barcodes-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
